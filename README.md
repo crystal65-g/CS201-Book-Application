@@ -4,8 +4,7 @@
 **Author:** Ganbolor Gansukh
 
 ## Project Description
-The **Book Application System** is a console-based Book Application built in Java to keep track of the books I have read. You can log both **Printed Books** and **AudioBooks**, and the program automatically figures out the cost ($0.50 per page for printed books and $0.25 per minute for audiobooks), checks against a $500 reading budget, blocks duplicate entries, and saves everything to a text file so your data isn't lost when you close the app.
-
+The **Book Application System** is a console-based Book Application built in Java to keep track of the books users have read. 
 ### What It Can Do
 * **Add Books:** Add printed books or audiobooks with automatic duplicate checking so the same title and author aren't added twice.
 * **View Recent Books:** It shows the last 6 books added overall, plus separate views for the last 3 printed books and last 3 audiobooks.
